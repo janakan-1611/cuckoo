@@ -75,3 +75,5 @@ complete menu, level, pause, failure, and victory states.
 19. Add dynamic pantograph calibration
 
 20. Build clockmaker survival HUD
+
+21. Add Level 1 tutorial gameplay
