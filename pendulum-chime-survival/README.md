@@ -51,3 +51,5 @@ complete menu, level, pause, failure, and victory states.
 7. Implement player movement controls
 
 8. Create pendulum animation system
+
+9. Build two-node pantograph mechanism
