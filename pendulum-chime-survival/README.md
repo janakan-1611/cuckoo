@@ -43,3 +43,5 @@ complete menu, level, pause, failure, and victory states.
 3. Create game engine and animation loop
 
 4. Implement game state management
+
+5. Design clockmaker attic environment
