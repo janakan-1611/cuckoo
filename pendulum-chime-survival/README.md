@@ -109,3 +109,5 @@ complete menu, level, pause, failure, and victory states.
 36. Add level transition animations
 
 37. Improve responsive canvas rendering
+
+38. Fix pantograph scaling and collision bugs
