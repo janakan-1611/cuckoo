@@ -434,3 +434,4 @@ export class Game {
     this.menuButton(490,590,300,58,"MAIN MENU");
     ctx.textAlign="left";
   }
+}
