@@ -111,3 +111,5 @@ complete menu, level, pause, failure, and victory states.
 37. Improve responsive canvas rendering
 
 38. Fix pantograph scaling and collision bugs
+
+39. Update README and gameplay documentation
