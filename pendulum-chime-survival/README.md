@@ -103,3 +103,5 @@ complete menu, level, pause, failure, and victory states.
 33. Implement instant restart functionality
 
 34. Add sound effects and clock chimes
+
+35. Polish UI and optimize gameplay
