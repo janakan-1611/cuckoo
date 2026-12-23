@@ -63,3 +63,5 @@ complete menu, level, pause, failure, and victory states.
 13. Add giant wall drawing surface
 
 14. Implement scaled blueprint tracing
+
+15. Add drawing accuracy calculation
