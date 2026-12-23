@@ -45,3 +45,5 @@ complete menu, level, pause, failure, and victory states.
 4. Implement game state management
 
 5. Design clockmaker attic environment
+
+6. Add wooden clockwork environment assets
