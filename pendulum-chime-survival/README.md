@@ -99,3 +99,5 @@ complete menu, level, pause, failure, and victory states.
 31. Implement Level 3 survival mechanics
 
 32. Add win and game over screens
+
+33. Implement instant restart functionality
