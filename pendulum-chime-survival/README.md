@@ -49,3 +49,5 @@ complete menu, level, pause, failure, and victory states.
 6. Add wooden clockwork environment assets
 
 7. Implement player movement controls
+
+8. Create pendulum animation system
