@@ -59,3 +59,5 @@ complete menu, level, pause, failure, and victory states.
 11. Add pantograph alignment controls
 
 12. Create miniature blueprint system
+
+13. Add giant wall drawing surface
