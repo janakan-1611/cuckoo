@@ -65,3 +65,5 @@ complete menu, level, pause, failure, and victory states.
 14. Implement scaled blueprint tracing
 
 15. Add drawing accuracy calculation
+
+16. Create ambient temperature system
