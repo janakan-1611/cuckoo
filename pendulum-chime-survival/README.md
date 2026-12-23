@@ -81,3 +81,5 @@ complete menu, level, pause, failure, and victory states.
 22. Implement Level 1 completion system
 
 23. Build multi-node pantograph system
+
+24. Add cuckoo weight movement system
