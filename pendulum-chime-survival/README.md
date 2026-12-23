@@ -73,3 +73,5 @@ complete menu, level, pause, failure, and victory states.
 18. Implement contraction phase mechanics
 
 19. Add dynamic pantograph calibration
+
+20. Build clockmaker survival HUD
