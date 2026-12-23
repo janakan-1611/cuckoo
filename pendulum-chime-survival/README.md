@@ -39,3 +39,5 @@ complete menu, level, pause, failure, and victory states.
 ## Development milestones
 
 2. Add HTML5 canvas structure
+
+3. Create game engine and animation loop
