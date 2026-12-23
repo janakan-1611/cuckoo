@@ -11,3 +11,31 @@ python -m http.server 8080
 ```
 
 Then open `http://localhost:8080/pendulum-chime-survival/`.
+
+## Controls
+
+- `W/A/S/D` or arrow keys: move the pantograph input
+- Mouse drag: move the pantograph input and hold to draw
+- Hold `Space`: draw
+- `E`: increase pantograph scale
+- `Q`: recalibrate the pantograph
+- `P` / `Escape`: pause or return to the menu
+- `R`: restart the current level
+
+## Objective
+
+Trace the miniature blueprint by moving the pantograph output onto the giant wall. The
+game measures completion by covered blueprint points and accuracy by the distance
+between traced samples and required path points. Level 1 requires 70%, Level 2
+requires 75%, and Level 3 requires 80% accuracy.
+
+## Implementation
+
+The project uses HTML5 Canvas, CSS, and vanilla JavaScript modules. It includes a
+delta-time animation loop, linked-point pantograph geometry, temperature scaling,
+pendulum timing, moving cuckoo weights, collision penalties, sound synthesis, and
+complete menu, level, pause, failure, and victory states.
+
+## Development milestones
+
+2. Add HTML5 canvas structure
