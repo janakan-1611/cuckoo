@@ -101,3 +101,5 @@ complete menu, level, pause, failure, and victory states.
 32. Add win and game over screens
 
 33. Implement instant restart functionality
+
+34. Add sound effects and clock chimes
