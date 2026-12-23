@@ -85,3 +85,5 @@ complete menu, level, pause, failure, and victory states.
 24. Add cuckoo weight movement system
 
 25. Implement cuckoo weight collision detection
+
+26. Add obstacle repositioning mechanics
