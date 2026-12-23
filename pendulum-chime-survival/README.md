@@ -71,3 +71,5 @@ complete menu, level, pause, failure, and victory states.
 17. Implement expansion phase mechanics
 
 18. Implement contraction phase mechanics
+
+19. Add dynamic pantograph calibration
