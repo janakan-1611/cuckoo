@@ -87,3 +87,5 @@ complete menu, level, pause, failure, and victory states.
 25. Implement cuckoo weight collision detection
 
 26. Add obstacle repositioning mechanics
+
+27. Build Level 2 thermal challenge
