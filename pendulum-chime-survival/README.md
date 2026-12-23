@@ -113,3 +113,5 @@ complete menu, level, pause, failure, and victory states.
 38. Fix pantograph scaling and collision bugs
 
 39. Update README and gameplay documentation
+
+40. Perform final three-level gameplay testing
