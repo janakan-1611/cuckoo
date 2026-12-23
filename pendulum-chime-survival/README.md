@@ -57,3 +57,5 @@ complete menu, level, pause, failure, and victory states.
 10. Implement linked arm scaling mechanics
 
 11. Add pantograph alignment controls
+
+12. Create miniature blueprint system
