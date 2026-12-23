@@ -67,3 +67,5 @@ complete menu, level, pause, failure, and victory states.
 15. Add drawing accuracy calculation
 
 16. Create ambient temperature system
+
+17. Implement expansion phase mechanics
