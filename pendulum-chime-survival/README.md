@@ -53,3 +53,5 @@ complete menu, level, pause, failure, and victory states.
 8. Create pendulum animation system
 
 9. Build two-node pantograph mechanism
+
+10. Implement linked arm scaling mechanics
