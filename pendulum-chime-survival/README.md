@@ -107,3 +107,5 @@ complete menu, level, pause, failure, and victory states.
 35. Polish UI and optimize gameplay
 
 36. Add level transition animations
+
+37. Improve responsive canvas rendering
