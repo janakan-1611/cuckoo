@@ -95,3 +95,5 @@ complete menu, level, pause, failure, and victory states.
 29. Build Level 3 survival environment
 
 30. Add unsynchronized cuckoo weight challenges
+
+31. Implement Level 3 survival mechanics
