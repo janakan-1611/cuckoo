@@ -69,3 +69,5 @@ complete menu, level, pause, failure, and victory states.
 16. Create ambient temperature system
 
 17. Implement expansion phase mechanics
+
+18. Implement contraction phase mechanics
