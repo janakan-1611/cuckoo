@@ -77,3 +77,5 @@ complete menu, level, pause, failure, and victory states.
 20. Build clockmaker survival HUD
 
 21. Add Level 1 tutorial gameplay
+
+22. Implement Level 1 completion system
