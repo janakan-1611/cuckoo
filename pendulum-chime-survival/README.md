@@ -83,3 +83,5 @@ complete menu, level, pause, failure, and victory states.
 23. Build multi-node pantograph system
 
 24. Add cuckoo weight movement system
+
+25. Implement cuckoo weight collision detection
