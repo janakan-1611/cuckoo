@@ -97,3 +97,5 @@ complete menu, level, pause, failure, and victory states.
 30. Add unsynchronized cuckoo weight challenges
 
 31. Implement Level 3 survival mechanics
+
+32. Add win and game over screens
