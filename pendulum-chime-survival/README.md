@@ -105,3 +105,5 @@ complete menu, level, pause, failure, and victory states.
 34. Add sound effects and clock chimes
 
 35. Polish UI and optimize gameplay
+
+36. Add level transition animations
