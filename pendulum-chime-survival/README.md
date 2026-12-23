@@ -89,3 +89,5 @@ complete menu, level, pause, failure, and victory states.
 26. Add obstacle repositioning mechanics
 
 27. Build Level 2 thermal challenge
+
+28. Implement Level 2 difficulty balancing
